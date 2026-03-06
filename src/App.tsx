@@ -1,13 +1,11 @@
-// import { TodoList } from './examples/keys/TodoListCorrect';
-// import { DynamicList } from './examples/reconciliation/DynamicList';
-import { UserManagement } from './features/user-management';
+import React from "react";
 
-export default function App() {
-	return (
-		<div className='container mx-auto max-w-4xl py-4'>
-			<UserManagement />
-			{/* <TodoList /> */}
-			{/* <DynamicList /> */}
-		</div>
-	);
-}
+const App = () => {
+  return (
+    <div>
+      <h4>Hello world</h4>
+    </div>
+  );
+};
+
+export default App;
